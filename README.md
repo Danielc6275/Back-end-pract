@@ -12,3 +12,4 @@ This is basically me learning node and possibly back-end development from tutori
 - How to use OS.
 - How to use the path method, as well as the separator method, join method, basaname and resolve method.
 - How to use readFile and writeFile with the file system.
+- How to create callback functions.
