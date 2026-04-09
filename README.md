@@ -5,7 +5,7 @@ Hello all,
 This is basically me learning node and possibly back-end development from tutorials.
 
 **So far, I have learned about:**
-- how to run node.
+- How to run node.
 - Some global variables.
 - How to export modules and use them with the **require()** method.
 - (*I did this with another tutorial already as well*) deconstructing objects.
