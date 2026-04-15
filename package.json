@@ -1,0 +1,25 @@
+{
+  "name": "back-end-pract",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/Danielc6275/Back-end-pract#readme",
+  "bugs": {
+    "url": "https://github.com/Danielc6275/Back-end-pract/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Danielc6275/Back-end-pract.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "1-intro.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "lodash": "^4.18.1"
+  }
+}
